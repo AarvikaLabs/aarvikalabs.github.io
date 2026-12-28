@@ -1,0 +1,53 @@
+<footer class="site-footer">
+  <div class="container footer-container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand-logo" href="{{ '/' | relative_url }}">
+          <div class="logo-icon app-icon-box">
+            <img src="{{ '/assets/images/aarvika-labs-logo.png' | relative_url }}" alt="" width="34" height="34" class="brand-app-icon">
+          </div>
+          <span class="logo-title">{{ site.title }}</span>
+        </a>
+        <p class="footer-desc">
+          Focused apps for everyday life, built with respect for your privacy.
+        </p>
+        <div class="footer-badges">
+          <span class="badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Privacy-focused</span>
+          <span class="badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg> Android apps</span>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Our Apps</h4>
+        <ul>
+          <li><a href="{{ '/snapvault/' | relative_url }}">SnapVault</a></li>
+          <li><span class="footer-app-soon">Simple PDF Reader <small>Coming soon</small></span></li>
+          <li><span class="footer-app-soon">Direct <small>Coming soon</small></span></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Legal &amp; Trust</h4>
+        <ul>
+          <li><a href="{{ '/privacy/' | relative_url }}">Website privacy</a></li>
+          <li><a href="{{ '/terms/' | relative_url }}">Website terms</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>About</h4>
+        <p class="footer-text-sm">Get to know <strong>{{ site.title }}</strong> and the apps we build.</p>
+        <ul>
+          <li><a href="{{ '/about/' | relative_url }}">About us</a></li>
+          <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+          <li><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; {{ 'now' | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
+      <p>Apps for everyday life.</p>
+    </div>
+  </div>
+</footer>

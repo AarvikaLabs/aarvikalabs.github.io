@@ -1,5 +1,5 @@
-.lab-contact, .lab-footer a { color: #cbd5e1; }
-.lab-contact:hover, .lab-footer a:hover { color: white; }
+.lab-contact { color: #cbd5e1; }
+.lab-contact:hover { color: white; }
 .lab-contact {
   font-size: .9rem;
   font-weight: 500;
@@ -92,25 +92,21 @@
 .explore span { font-size: 1.45rem; }
 .snapvault:is(:hover, :focus-visible) { border-color: #918aff; }
 .snapvault:is(:hover, :focus-visible) .explore { color: white; }
-.lab-footer {
-  margin-block: 4rem 2rem;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem;
-  justify-content: space-between;
-  font-size: .875rem;
+.portfolio { padding-bottom: 4rem; }
+.footer-app-soon {
+  display: block;
   color: var(--text-muted);
+  font-size: .875rem;
 }
-.lab-footer::before {
-  content: "";
-  width: 100%;
-  border-top: 1px solid var(--border-color);
-  margin-bottom: 1rem;
+.footer-app-soon small {
+  display: block;
+  color: var(--text-dim);
+  font-size: .75rem;
 }
+.site-footer .footer-links-col a { overflow-wrap: anywhere; }
 @media (max-width: 800px) {
   .apps { grid-template-columns: 1fr; max-width: 480px; margin: auto; }
   .app-info h2 { font-size: 1.5rem; }
-  .lab-footer { justify-content: center; }
 }
 @media (max-width: 420px) {
   .container { padding-inline: 1rem; }
@@ -118,5 +114,3 @@
   .brand-logo { gap: .35rem; }
   .lab-contact { font-size: .8rem; }
 }
-
-.lab-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.25rem; }
