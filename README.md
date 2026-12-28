@@ -1,7 +1,6 @@
-# SnapVault — Official Website
+# Aarvika Labs
 
-This repository powers the official website and legal pages for **SnapVault**, built with **Jekyll** and available at:
-👉 **[https://aarvikalabs.com](https://aarvikalabs.com)**
+The [Aarvika Labs portfolio](https://aarvikalabs.com/) runs on Jekyll and GitHub Pages. Edit `index.html` for the app lineup and `snapvault.html` for [SnapVault](https://aarvikalabs.com/snapvault/). Its privacy policy and terms remain at `/privacy` and `/terms`.
 
 > **Note on Licensing:** This repository contains the source code for the public website. The **SnapVault Android mobile application** itself is proprietary software developed by **Aarvika Labs**. All rights reserved.
 

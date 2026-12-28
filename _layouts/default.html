@@ -28,6 +28,10 @@
   <!-- Stylesheet -->
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
+  {% if page.portfolio %}
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+  {% endif %}
+
   <!-- Favicon & Social Icons -->
   <link rel="icon" type="image/png" href="{{ '/assets/images/aarvika-labs-logo.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/images/aarvika-labs-logo.png' | relative_url }}">
@@ -35,14 +39,33 @@
   <meta property="twitter:image" content="{{ site.url }}{{ '/assets/images/aarvika-labs-logo.png' | relative_url }}">
 </head>
 <body class="theme-dark">
+  {% if page.portfolio %}
+  <header class="site-header">
+    <div class="container header-container">
+      <a class="brand-logo" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/images/aarvika-labs-logo.png' | relative_url }}" width="40" height="40" alt="">
+        <span class="logo-title">{{ site.title }}</span>
+      </a>
+      <a class="lab-contact" href="mailto:{{ site.author.email }}">Get in touch <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  {% else %}
   {% include navbar.html %}
+  {% endif %}
 
   <main class="site-main">
     {{ content }}
   </main>
 
+  {% if page.portfolio %}
+  <footer class="container lab-footer">
+    <span>&copy; {{ 'now' | date: "%Y" }} {{ site.title }}</span>
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  </footer>
+  {% else %}
   {% include footer.html %}
 
   <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+  {% endif %}
 </body>
 </html>
