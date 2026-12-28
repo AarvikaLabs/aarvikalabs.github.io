@@ -9,10 +9,10 @@
           <span class="logo-title">Aarvika Labs</span>
         </div>
         <p class="footer-desc">
-          Creator of SnapVault — the on-device AI screenshot vault and smart organizer for Android. Zero cloud telemetry. Absolute privacy guaranteed.
+          SnapVault organizes screenshots on Android using on-device text recognition and search.
         </p>
         <div class="footer-badges">
-          <span class="badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> 100% On-Device Processing</span>
+          <span class="badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> On-device OCR</span>
           <span class="badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> AES-256 Storage</span>
         </div>
       </div>
@@ -31,8 +31,8 @@
       <div class="footer-links-col">
         <h4>Legal & Trust</h4>
         <ul>
-          <li><a href="{{ '/privacy' | relative_url }}">Privacy Policy</a></li>
-          <li><a href="{{ '/terms' | relative_url }}">Terms of Service</a></li>
+          <li><a href="{{ '/snapvault/privacy/' | relative_url }}">Privacy Policy</a></li>
+          <li><a href="{{ '/snapvault/terms/' | relative_url }}">Terms of Service</a></li>
           <li><a href="{{ '/snapvault/#faq' | relative_url }}">Security FAQ</a></li>
         </ul>
       </div>
@@ -48,7 +48,7 @@
 
     <div class="footer-bottom">
       <p>&copy; {{ 'now' | date: "%Y" }} Aarvika Labs. All rights reserved. SnapVault is an independent privacy-first Android application.</p>
-      <p class="footer-privacy-note">No cookies, no trackers, no external analytics used on this site.</p>
+      <p class="footer-privacy-note"><a href="{{ '/privacy/' | relative_url }}">Website privacy</a> · <a href="{{ '/terms/' | relative_url }}">Website terms</a></p>
     </div>
   </div>
 </footer>

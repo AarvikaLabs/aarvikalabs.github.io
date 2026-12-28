@@ -118,3 +118,5 @@
   .brand-logo { gap: .35rem; }
   .lab-contact { font-size: .8rem; }
 }
+
+.lab-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.25rem; }

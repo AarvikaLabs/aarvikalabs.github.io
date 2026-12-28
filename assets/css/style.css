@@ -1846,3 +1846,9 @@ p {
     padding-bottom: 1.1rem;
   }
 }
+
+.legal-content a, .privacy-pledge-box a, .footer-privacy-note a {
+  color: #aeb6ff;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
