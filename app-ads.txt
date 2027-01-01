@@ -1,0 +1,4 @@
+# Aarvika Labs - authorized app ad sellers
+# Replace the following example with your personalized app-ads.txt line from AdMob.
+# Remove the leading # after inserting your real publisher ID.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
